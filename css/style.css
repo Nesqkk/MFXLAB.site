@@ -1,0 +1,443 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #222;
+    overflow-x: hidden;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 40px;
+}
+
+/* Logo do MFXLAB */
+
+.logo {
+    width: 120px;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.03);
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17448f;
+
+    margin-left: 30px;
+    font-weight: 600;
+
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a:hover {
+    color: #0d63ff;
+}
+
+nav a::after {
+    content: "";
+
+    width: 0%;
+    height: 2px;
+
+    background: #0d63ff;
+
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 120px 20px 80px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(13,99,255,0.18),
+    transparent 30%),
+
+    radial-gradient(circle at bottom right,
+    rgba(13,99,255,0.18),
+    transparent 30%),
+
+    linear-gradient(
+        135deg,
+        #f5f8fc,
+        #dde7f2
+    );
+}
+
+/* EFEITO NO FUNDO DO SITE */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    background: rgba(13,99,255,0.08);
+
+    border-radius: 50%;
+
+    filter: blur(80px);
+
+    top: -120px;
+    left: -100px;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    background: rgba(23,68,143,0.08);
+
+    border-radius: 50%;
+
+    filter: blur(80px);
+
+    bottom: -100px;
+    right: -100px;
+}
+
+/* TEXTO PRINCIPAL */
+
+.hero-text {
+    max-width: 850px;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 58px;
+    color: #17448f;
+
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 22px;
+    color: #4b5563;
+
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+/* OS BOTÕES */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp {
+
+    text-decoration: none;
+    padding: 16px 34px;
+    border-radius: 12px;
+
+    font-weight: bold;
+    transition: 0.3s;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* BOTÃO AZUL */
+
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        #17448f,
+        #0d63ff
+    );
+
+    color: white;
+
+    box-shadow:
+    0 8px 20px rgba(13,99,255,0.25);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 14px 30px rgba(13,99,255,0.35);
+}
+
+/* BOTÃO SECUNDÁRIO */
+
+.btn-secondary {
+    border: 2px solid #17448f;
+    color: #17448f;
+
+    background: rgba(255,255,255,0.65);
+    backdrop-filter: blur(12px);
+}
+
+.btn-secondary:hover {
+    background: #17448f;
+    color: white;
+}
+
+/* SEÇÕES */
+
+.valores,
+.atendimento {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.valores h2,
+.atendimento h2 {
+    font-size: 40px;
+    color: #17448f;
+    margin-bottom: 50px;
+}
+
+/* PARTE DE VALOR */
+
+.card-valor {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(14px);
+
+    max-width: 420px;
+    margin: auto;
+
+    padding: 40px;
+
+    border-radius: 22px;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.card-valor:hover {
+    transform: translateY(-8px);
+}
+
+.card-valor h3 {
+    font-size: 28px;
+    color: #17448f;
+    margin-bottom: 15px;
+}
+
+.card-valor p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* REGIÕES */
+
+.regioes {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.card-regiao {
+    background: white;
+
+    width: 320px;
+    padding: 40px;
+
+    border-radius: 22px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.card-regiao:hover {
+    transform: translateY(-8px);
+}
+
+.card-regiao h3 {
+    color: #17448f;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.btn-whatsapp {
+    background: #25d366;
+    color: white;
+
+    margin-top: 20px;
+
+    box-shadow:
+    0 10px 20px rgba(37,211,102,0.25);
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+footer {
+    background:
+    linear-gradient(
+        135deg,
+        #173e83,
+        #0d63ff
+    );
+
+    color: white;
+    text-align: center;
+
+    padding: 45px 20px;
+}
+
+/* ===== FOOTER MELHORADO ===== */
+
+.footer-container {
+
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* TITULOS */
+
+.footer-box h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* TEXTO */
+
+.footer-box p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* SELOS */
+
+.selos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.selo-img {
+
+    width: 90px;
+    height: auto;
+
+    background: white;
+
+    padding: 10px;
+    border-radius: 12px;
+
+    object-fit: contain;
+}
+
+/* REDES SOCIAIS */
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+}
+
+.redes-sociais img {
+
+    width: 50px;
+    height: 50px;
+
+    object-fit: contain;
+
+    transition: 0.3s;
+}
+
+.redes-sociais img:hover {
+    transform: scale(1.1);
+}

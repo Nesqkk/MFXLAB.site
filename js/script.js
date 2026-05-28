@@ -1,0 +1,1 @@
+console.log("MFXLAB carregado com sucesso");
